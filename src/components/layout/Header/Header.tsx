@@ -5,7 +5,7 @@ import { Container } from '../../ui/Container/Container'
 import { MAIN_NAV_ITEMS } from '../../../navigation/mainNav'
 import styles from './Header.module.scss'
 
-const LOGO_SRC = '/images/logos/larioja_verde.svg'
+const LOGO_SRC = '/images/logos/logo-larioja.png'
 
 export function Header() {
   const { t, i18n } = useTranslation()
