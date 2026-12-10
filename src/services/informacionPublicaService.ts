@@ -86,6 +86,11 @@ const informacionPublicaData: InformacionPublicaPageData = {
       introKey: 'informacionPublica.categories.transparencia.intro',
       resources: [
         {
+          id: 'desarrollo-minero',
+          titleKey: 'informacionPublica.categories.transparencia.resources.desarrolloMinero',
+          href: 'https://larioja.gob.ar/desarrollo-minero.pdf',
+        },
+        {
           id: 'empresas-provincia',
           titleKey: 'informacionPublica.categories.transparencia.resources.empresasProvincia',
           href: '#',

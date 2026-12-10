@@ -574,6 +574,7 @@
         "title": "Transparency",
         "intro": "Transparency and free access to public information are the fundamental pillars of mining’s legitimacy as a State policy. We believe in a model of management that is open to citizens, in which oversight and statistical data reflect the technical and economic reality of the sector.",
         "resources": {
+          "desarrolloMinero": "Mining Development",
           "empresasProvincia": "Companies operating in the province",
           "datosEstadisticos": "Statistical Data",
           "capacitaciones": "Training"
