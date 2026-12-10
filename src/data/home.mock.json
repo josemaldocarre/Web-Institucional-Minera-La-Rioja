@@ -137,6 +137,14 @@
         "descriptionKey": "home.externalPortals.emse.description",
         "ctaKey": "home.externalPortals.emse.cta",
         "accent": "green"
+      },
+      {
+        "href": "https://kallpaenergia.com/",
+        "image": "/images/gestion-minera/kallpa.png",
+        "titleKey": "home.externalPortals.kallpa.title",
+        "descriptionKey": "home.externalPortals.kallpa.description",
+        "ctaKey": "home.externalPortals.kallpa.cta",
+        "accent": "orange"
       }
     ]
   },

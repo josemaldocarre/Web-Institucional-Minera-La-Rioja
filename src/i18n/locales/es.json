@@ -98,6 +98,11 @@
         "title": "EMSE",
         "description": "Accedé al sitio de Energía y Minerales Sociedad del Estado, empresa pública de la provincia de La Rioja.",
         "cta": "Visitar sitio"
+      },
+      "kallpa": {
+        "title": "Kallpa Energía",
+        "description": "Empresa local enfocada en proyectos mineros sostenibles y formación profesional.",
+        "cta": "Visitar sitio"
       }
     },
     "missionObjectives": {

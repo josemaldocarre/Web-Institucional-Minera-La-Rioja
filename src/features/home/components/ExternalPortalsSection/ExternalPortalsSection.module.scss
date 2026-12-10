@@ -103,6 +103,12 @@
     gap: var(--space-8);
   }
 
+  .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - var(--space-8)) / 2);
+  }
+
   .content {
     padding: var(--space-10) var(--space-8);
   }
