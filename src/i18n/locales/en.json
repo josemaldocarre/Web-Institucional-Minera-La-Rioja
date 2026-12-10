@@ -186,19 +186,30 @@
       "intro": "The management team of the Secretariat of Mining leads the implementation and technical-institutional oversight of provincial mining policy, ensuring compliance with the strategic goals of sustainability, transparency, and local development defined for the well-being of the province.",
       "labels": {
         "name": "Name",
-        "role": "Position"
+        "role": "Position",
+        "email": "Email",
+        "website": "Website",
+        "address": "Address"
       },
       "gobernador": {
         "heading": "GOVERNMENT OF THE PROVINCE OF LA RIOJA",
-        "role": "Governor of the Province of La Rioja"
+        "role": "Governor of La Rioja",
+        "imageAlt": "Photograph of Ricardo Clemente Quintela"
+      },
+      "vicegobernadora": {
+        "heading": "GOVERNMENT OF THE PROVINCE OF LA RIOJA",
+        "role": "Vice Governor of La Rioja",
+        "imageAlt": "Photograph of Teresita Madera"
       },
       "ministro": {
         "heading": "MINISTRY OF LABOR, EMPLOYMENT, INDUSTRY AND MINING",
-        "role": "Minister of Labor, Employment, Industry and Mining"
+        "role": "Minister of Labor, Employment, Industry and Mining",
+        "imageAlt": "Photograph of Federico Bazan"
       },
       "secretaria": {
         "heading": "SECRETARIAT OF MINING",
-        "role": "Secretary of Mining"
+        "role": "Secretary of Mining",
+        "placeholderAlt": "Initials of Ivanna María Guardia"
       },
       "unidades": {
         "dgMineria": "General Directorate of Mining",

@@ -28,6 +28,24 @@ export const INSTITUCIONAL_AUTHORITY_VACANT = 'VACANTE' as const
 export interface AuthorityLabels {
   readonly nameKey: string
   readonly roleKey: string
+  readonly emailKey: string
+  readonly websiteKey: string
+  readonly addressKey: string
+}
+
+export interface AuthorityPortrait {
+  readonly src: string
+  readonly altKey: string
+}
+
+export interface AuthorityPlaceholder {
+  readonly initials: string
+  readonly altKey: string
+}
+
+export interface AuthorityWebsite {
+  readonly href: string
+  readonly label: string
 }
 
 export interface AuthoritySuperior {
@@ -36,6 +54,11 @@ export interface AuthoritySuperior {
   readonly name: string
   readonly roleKey: string
   readonly accent?: 'green' | 'orange'
+  readonly image?: AuthorityPortrait
+  readonly placeholder?: AuthorityPlaceholder
+  readonly email?: string
+  readonly website?: AuthorityWebsite
+  readonly address?: string
 }
 
 export interface AuthorityDependencia {
@@ -464,14 +487,44 @@ const institucionalData: InstitucionalPageData = {
     labels: {
       nameKey: 'institucional.autoridades.labels.name',
       roleKey: 'institucional.autoridades.labels.role',
+      emailKey: 'institucional.autoridades.labels.email',
+      websiteKey: 'institucional.autoridades.labels.website',
+      addressKey: 'institucional.autoridades.labels.address',
     },
     superiores: [
       {
         id: 'gobernador',
         headingKey: 'institucional.autoridades.gobernador.heading',
-        name: 'Ricardo Quintela',
+        name: 'Ricardo Clemente Quintela',
         roleKey: 'institucional.autoridades.gobernador.role',
         accent: 'orange',
+        image: {
+          src: '/images/institucional/ricardo_clemente_quintela.jpeg',
+          altKey: 'institucional.autoridades.gobernador.imageAlt',
+        },
+        email: 'info@larioja.gob.ar',
+        website: {
+          href: 'https://www.larioja.gov.ar',
+          label: 'www.larioja.gov.ar',
+        },
+        address: '25 de Mayo y San Nicolás de Bari',
+      },
+      {
+        id: 'vicegobernadora',
+        headingKey: 'institucional.autoridades.vicegobernadora.heading',
+        name: 'Teresita Madera',
+        roleKey: 'institucional.autoridades.vicegobernadora.role',
+        accent: 'green',
+        image: {
+          src: '/images/institucional/teresita-madera.jpeg',
+          altKey: 'institucional.autoridades.vicegobernadora.imageAlt',
+        },
+        email: 'privadopresidencia@legislaturalarioja.gob.ar',
+        website: {
+          href: 'https://legislaturalarioja.gov.ar',
+          label: 'legislaturalarioja.gov.ar',
+        },
+        address: 'Dalmacio Vélez Sarsfield 800',
       },
       {
         id: 'ministro',
@@ -479,13 +532,23 @@ const institucionalData: InstitucionalPageData = {
         name: 'Federico Bazan',
         roleKey: 'institucional.autoridades.ministro.role',
         accent: 'orange',
+        image: {
+          src: '/images/institucional/federico_bazan.jpeg',
+          altKey: 'institucional.autoridades.ministro.imageAlt',
+        },
+        email: 'Privadomintrabajolr@gmail.com',
+        address: 'Hipólito Yrigoyen 148',
       },
       {
         id: 'secretaria',
         headingKey: 'institucional.autoridades.secretaria.heading',
-        name: 'Abg. Ivanna María Guardia',
+        name: 'Ivanna María Guardia',
         roleKey: 'institucional.autoridades.secretaria.role',
         accent: 'green',
+        placeholder: {
+          initials: 'IG',
+          altKey: 'institucional.autoridades.secretaria.placeholderAlt',
+        },
       },
     ],
     direccionesGenerales: [

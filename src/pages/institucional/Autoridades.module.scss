@@ -6,42 +6,93 @@
   gap: var(--space-10);
 }
 
+.superiores {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin: 0 auto;
+}
+
 .secretariaCard {
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+  width: 100%;
   max-width: 40rem;
+  height: 100%;
   padding: var(--space-8) var(--space-6);
   border-radius: 1rem;
-  color: var(--color-white);
-  background: linear-gradient(135deg, hsl(80 75% 40%) 0%, hsl(79 98% 25%) 100%);
-  box-shadow:
-    0 16px 40px color-mix(in srgb, v.$color-dark-gray 14%, transparent),
-    0 4px 12px color-mix(in srgb, v.$color-dark-green 20%, transparent);
+  color: var(--color-text-primary);
+  background: var(--color-white);
+  border: 2px solid var(--color-dark-green);
+  box-shadow: var(--shadow-header);
 }
 
 .secretariaCardOrange {
-  background: linear-gradient(135deg, color-mix(in srgb, #e59103 45%, #df6319) 0%, #db5506 100%);
-  box-shadow:
-    0 16px 40px color-mix(in srgb, v.$color-dark-gray 14%, transparent),
-    0 4px 12px color-mix(in srgb, var(--color-orange) 20%, transparent);
+  background: var(--color-white);
+  border-color: var(--color-orange);
+  box-shadow: var(--shadow-header);
+}
+
+.cardHeader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 2 / 2;
+  overflow: hidden;
+  border: 3px solid var(--color-header-border);
+  border-radius: 0.75rem;
+  background-color: var(--color-white);
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-surface-muted);
+  color: var(--color-dark-green);
+  font-family: var(--font-family-display);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: var(--font-weight-black);
+  letter-spacing: 0.06em;
+  line-height: 1;
 }
 
 .secretariaHeading {
   margin: 0;
+  min-width: 0;
   font-family: var(--font-family-display);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
   line-height: var(--line-height-normal);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--color-white) 88%, transparent);
+  color: var(--color-text-muted);
 }
 
 .secretariaFields {
   display: flex;
   flex-direction: column;
   gap: var(--space-5);
+  min-width: 0;
 }
 
 .fieldBlock {
@@ -58,11 +109,7 @@
   line-height: var(--line-height-normal);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--color-white) 72%, transparent);
-}
-
-.secretariaCard .fieldLabel {
-  color: color-mix(in srgb, var(--color-white) 72%, transparent);
+  color: var(--color-text-muted);
 }
 
 .secretariaName {
@@ -72,6 +119,7 @@
   font-weight: var(--font-weight-black);
   line-height: var(--line-height-tight);
   letter-spacing: -0.02em;
+  color: var(--color-text-primary);
 }
 
 .secretariaRole {
@@ -80,6 +128,49 @@
   font-size: var(--font-size-lg);
   font-weight: var(--font-weight-semibold);
   line-height: var(--line-height-snug);
+  color: var(--color-text-primary);
+}
+
+.contactLink {
+  color: var(--color-dark-green);
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-snug);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+
+  &:hover {
+    color: var(--color-dark-green);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-dark-green);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+.secretariaCardOrange .contactLink {
+  color: color-mix(in srgb, var(--color-orange) 78%, #000);
+
+  &:hover {
+    color: color-mix(in srgb, var(--color-orange) 78%, #000);
+  }
+
+  &:focus-visible {
+    outline-color: color-mix(in srgb, var(--color-orange) 78%, #000);
+  }
+}
+
+.contactValue {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-snug);
+  color: var(--color-text-primary);
 }
 
 .responsibleName {
@@ -131,7 +222,22 @@
 }
 
 @media (width >= v.$breakpoint-header-desktop) {
+  .superiores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+  }
+
   .secretariaCard {
+    max-width: none;
     padding: var(--space-10) var(--space-8);
+  }
+
+  .cardHeader {
+    grid-template-columns: minmax(0, 35%) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .secretariaHeading {
+    text-align: center;
   }
 }
