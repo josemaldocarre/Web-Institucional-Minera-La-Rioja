@@ -582,5 +582,91 @@
         "intro": "《2026–2030年矿业发展五年计划》是我们的战略路线图，旨在将本省的地质潜力与人力潜力转化为拉里奥哈人的实际福祉。本文件源于广泛的技术对话和地方对话，所确立的模式借助铜、锂等关键矿产，有竞争力地服务于全球能源转型，并在明确的社会与气候责任下促进正规就业和投资。请下载并了解指导我们地区生产前景的完整计划。"
       }
     }
+  },
+  "programas": {
+    "page": {
+      "description": "请了解矿业秘书处面向拉里奥哈地方发展和手工艺劳动价值提升的各项计划。"
+    },
+    "tallerArtesanias": {
+      "title": "Taller de Artesanías",
+      "intro": "具有拉里奥哈特色的矿业特别包括对小规模生产和手工艺劳动的扶持与展示。",
+      "body": "矿业秘书处通过 Taller de Piedra，积极推动为我们这片土地特有的建筑用石材和工业矿物在产地提升附加值，例如花岗岩、板状石材和洞石。",
+      "imageAlt": "Taller de Artesanías",
+      "gallery": {
+        "itemAlt": "石材手工艺品 {{n}}",
+        "expandAria": "查看放大图片：{{alt}}",
+        "closeAria": "关闭图片",
+        "dialogAria": "图片放大视图"
+      }
+    }
+  },
+  "contacto": {
+    "page": {
+      "description": "拉里奥哈省政府矿业秘书处的官方沟通渠道。"
+    },
+    "contact": {
+      "title": "服务渠道",
+      "intro": "我们随时为您解答技术咨询、接收行政投诉、办理 guías de transporte，或向生产者和公众提供机构协助。",
+      "body": "您可以在此查看我们的电话联系方式、官方电子邮箱、公众接待时间，以及拉里奥哈市中央办公室的地理位置。"
+    },
+    "hours": {
+      "title": "接待时间",
+      "days": "周一至周五",
+      "time": "08:00至13:00"
+    },
+    "primaryContact": {
+      "title": "机构联系方式",
+      "label": "主邮箱"
+    },
+    "emails": {
+      "title": "电子邮箱",
+      "areas": {
+        "secretaria": "矿业秘书处"
+      }
+    },
+    "social": {
+      "title": "社交媒体",
+      "facebookLabel": "拉里奥哈矿业秘书处"
+    },
+    "location": {
+      "title": "地址",
+      "mapTitle": "矿业秘书处中央办公室的位置"
+    }
+  },
+  "noticias": {
+    "pageTitle": "拉里奥哈矿业动态",
+    "pageDescription": "关于本省矿业活动的机构、环境和社区信息。",
+    "filtersLabel": "按类别筛选新闻",
+    "filterAll": "全部",
+    "readMore": "阅读更多",
+    "backToNews": "返回新闻",
+    "backToList": "返回新闻列表",
+    "empty": "此类别暂无新闻。",
+    "categories": {
+      "institucional": "机构",
+      "ambiente": "环境",
+      "comunidad": "社区",
+      "desarrolloMinero": "矿业发展",
+      "innovacion": "创新",
+      "inversiones": "投资"
+    }
+  },
+  "footer": {
+    "institutional": {
+      "regionLabel": "机构信息",
+      "intro": "面向负责任、透明并与本省发展相衔接的矿业机构平台。"
+    },
+    "contact": {
+      "title": "联系方式",
+      "address": "Pelagio B. Luna 800, La Rioja, Argentina",
+      "email": "mineria@larioja.gob.ar"
+    },
+    "social": {
+      "facebook": "Facebook - 拉里奥哈矿业秘书处",
+      "instagram": "Instagram - 拉里奥哈矿业秘书处",
+      "linkedin": "LinkedIn - 拉里奥哈矿业秘书处",
+      "youtube": "YouTube - 拉里奥哈矿业秘书处"
+    },
+    "copyright": "© 2026 矿业秘书处 - 拉里奥哈省政府。保留所有权利。"
   }
 }
