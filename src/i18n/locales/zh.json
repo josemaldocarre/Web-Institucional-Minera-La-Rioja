@@ -499,5 +499,88 @@
         }
       }
     }
+  },
+  "gestionMinera": {
+    "page": {
+      "description": "请查阅矿业秘书处为管理拉里奥哈矿业活动而提供的服务、办事手续和资料。",
+      "sectionNavAria": "矿业管理页面的栏目"
+    },
+    "tramites": {
+      "title": "办事手续",
+      "intro": "为提高本省矿产资源行政管理的效率和透明度，现向用户和专业人员提供数字化服务与办事手续平台。矿业秘书处通过这一技术空间管理生产者登记，依照 Código Nacional de Minería 管理本省矿业地籍，办理 pedimentos，签发矿产品准运单，并处理强制性通知和宣誓申报，从而保障法律确定性并对矿业活动实施严格监管。",
+      "catastro": {
+        "viewerTitle": "{{title}}交互式查看器",
+        "downloadDwg": "下载 DWG",
+        "downloadPdf": "下载 PDF",
+        "errorMapInit": "无法初始化地籍查看器。请稍后重试。",
+        "errorGeojsonLoad": "无法加载地籍地理信息。",
+        "errorGeojsonInvalid": "地籍地理信息的格式无效。",
+        "errorNoGeometries": "地理信息中没有可显示的有效几何图形。",
+        "emptyProperties": "此宗地暂无可用信息。",
+        "identifyTitle": "此位置的宗地",
+        "noParcelAssociated": "未找到关联宗地。",
+        "legendTitle": "类别",
+        "fields": {
+          "type": "类型",
+          "expediente": "案卷编号",
+          "titular": "权利人",
+          "departamento": "行政区",
+          "superficie": "面积"
+        },
+        "type": {
+          "cateos": "探矿许可",
+          "manifestaciones": "发现申报",
+          "canteras": "采石场",
+          "minas": "矿山",
+          "pasma-minas": "PASMA 矿山",
+          "aluviones": "Aluviones",
+          "areas-especiales": "特殊区域"
+        },
+        "layers": {
+          "cateos": "探矿许可",
+          "manifestaciones": "发现申报",
+          "canteras": "采石场",
+          "minas": "矿山",
+          "pasma-minas": "PASMA 矿山",
+          "aluviones": "Aluviones",
+          "areas-especiales": "特殊区域"
+        }
+      }
+    }
+  },
+  "informacionPublica": {
+    "page": {
+      "description": "拉里奥哈矿业秘书处的文件资料、透明度与公开信息获取门户。",
+      "sectionAria": "公开信息查询中心"
+    },
+    "categoriesLabel": "类别",
+    "categories": {
+      "normativas": {
+        "title": "法规",
+        "intro": "法律确定性、经济可预期性以及对自然遗产的严格保护，依托于稳健、透明的法律框架。在本栏目可以查阅规范矿业活动的国家和省级法规。我们的监管框架确保普查、勘探和开采各阶段均按照最严格的环境标准实施，优先保护水资源，并与 Ministerio del Agua y Energía 协同，同时保障保护我们领土的各项法律充分有效。",
+        "resources": {
+          "constitucionNacional": "Constitución Nacional",
+          "codigoProcedimientoMinero": "Código de Procedimiento Minero",
+          "constitucionProvincial": "Constitución Provincial",
+          "codigoMineroNacional": "Código Minero Nacional",
+          "leyAmbientalNacional": "Ley Ambiental Nacional",
+          "normativaProveedores": "Normativa de Proveedores"
+        }
+      },
+      "transparencia": {
+        "title": "透明度",
+        "intro": "透明度和自由获取公开信息，是矿业作为国家层面的公共政策具有正当性的根本支柱。我们主张面向公众开放的管理模式，使监督检查和统计数据反映本行业的技术和经济现实。",
+        "resources": {
+          "desarrolloMinero": "Desarrollo minero",
+          "empresasProvincia": "在本省开展业务的企业",
+          "datosEstadisticos": "统计数据",
+          "capacitaciones": "培训"
+        }
+      },
+      "planQuinquenal": {
+        "title": "五年计划",
+        "intro": "《2026–2030年矿业发展五年计划》是我们的战略路线图，旨在将本省的地质潜力与人力潜力转化为拉里奥哈人的实际福祉。本文件源于广泛的技术对话和地方对话，所确立的模式借助铜、锂等关键矿产，有竞争力地服务于全球能源转型，并在明确的社会与气候责任下促进正规就业和投资。请下载并了解指导我们地区生产前景的完整计划。"
+      }
+    }
   }
 }
