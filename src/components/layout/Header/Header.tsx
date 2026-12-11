@@ -17,6 +17,7 @@ export function Header() {
 
   const isEs = i18n.language.startsWith('es')
   const isEn = i18n.language.startsWith('en')
+  const isZh = i18n.language.startsWith('zh')
 
   const closeMobile = useCallback(() => {
     setMobileOpen(false)
@@ -106,6 +107,19 @@ export function Header() {
         }}
       >
         EN
+      </button>
+      <span className={styles.langSep} aria-hidden>
+        /
+      </span>
+      <button
+        type="button"
+        className={styles.langButton}
+        aria-pressed={isZh}
+        onClick={() => {
+          setLang('zh')
+        }}
+      >
+        中文
       </button>
     </div>
   )
@@ -240,7 +254,7 @@ export function Header() {
 
                 <p className={styles.mobileLangHint}>
                   {t('layout.langMobileHint', {
-                    lang: isEs ? 'ES' : 'EN',
+                    lang: isZh ? '中文' : isEn ? 'EN' : 'ES',
                   })}
                 </p>
               </div>
