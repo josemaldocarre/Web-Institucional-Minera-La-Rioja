@@ -17,6 +17,7 @@
     "gestionMinera": "Mining Management",
     "informacionPublica": "Public Documents",
     "programas": "Programs",
+    "noticias": "News",
     "contacto": "Contact"
   },
   "footer": {
@@ -156,9 +157,30 @@
       }
     }
   },
+  "noticias": {
+    "pageTitle": "News from mining in La Rioja",
+    "pageDescription": "Institutional, environmental and community information about mining activity in the province.",
+    "filtersLabel": "Filter news by category",
+    "filterAll": "All",
+    "readMore": "Read more",
+    "backToNews": "Back to news",
+    "backToList": "Back to the list",
+    "empty": "There are no news items in this category.",
+    "categories": {
+      "institucional": "Institutional",
+      "ambiente": "Environment",
+      "comunidad": "Community",
+      "desarrolloMinero": "Mining Development",
+      "innovacion": "Innovation",
+      "inversiones": "Investments"
+    }
+  },
   "seo": {
     "documentTitleHome": "Mining La Rioja - Institutional Website",
-    "metaDescriptionHome": "Institutional mining website for La Rioja: transparency, procedures, and information for citizens."
+    "metaDescriptionHome": "Institutional mining website for La Rioja: transparency, procedures, and information for citizens.",
+    "documentTitleNews": "News - Mining La Rioja",
+    "metaDescriptionNews": "Institutional, environmental and community information about mining activity in the province.",
+    "documentTitleNewsArticle": "{{title}} - Mining La Rioja"
   },
   "common": {
     "loading": "Loading…",

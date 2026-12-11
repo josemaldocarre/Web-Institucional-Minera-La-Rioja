@@ -17,6 +17,7 @@
     "gestionMinera": "Gestión Minera",
     "informacionPublica": "Documentos Públicos",
     "programas": "Programas",
+    "noticias": "Noticias",
     "contacto": "Contacto"
   },
   "footer": {
@@ -156,9 +157,30 @@
       }
     }
   },
+  "noticias": {
+    "pageTitle": "Novedades de la minería riojana",
+    "pageDescription": "Información institucional, ambiental y comunitaria sobre la actividad minera en la provincia.",
+    "filtersLabel": "Filtrar noticias por categoría",
+    "filterAll": "Todas",
+    "readMore": "Leer más",
+    "backToNews": "Volver a noticias",
+    "backToList": "Volver al listado",
+    "empty": "No hay noticias en esta categoría.",
+    "categories": {
+      "institucional": "Institucional",
+      "ambiente": "Ambiente",
+      "comunidad": "Comunidad",
+      "desarrolloMinero": "Desarrollo minero",
+      "innovacion": "Innovación",
+      "inversiones": "Inversiones"
+    }
+  },
   "seo": {
     "documentTitleHome": "Minería La Rioja - Web Institucional",
-    "metaDescriptionHome": "Sitio institucional de minería en La Rioja: transparencia, trámites e información para la ciudadanía."
+    "metaDescriptionHome": "Sitio institucional de minería en La Rioja: transparencia, trámites e información para la ciudadanía.",
+    "documentTitleNews": "Noticias - Minería La Rioja",
+    "metaDescriptionNews": "Información institucional, ambiental y comunitaria sobre la actividad minera en la provincia.",
+    "documentTitleNewsArticle": "{{title}} - Minería La Rioja"
   },
   "common": {
     "loading": "Cargando…",

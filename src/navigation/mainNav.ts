@@ -13,6 +13,7 @@ export const MAIN_NAV_ITEMS: readonly MainNavItem[] = [
   { path: 'gestion-minera', labelKey: 'nav.gestionMinera' },
   { path: 'informacion-publica', labelKey: 'nav.informacionPublica' },
   { path: 'programas', labelKey: 'nav.programas' },
+  { path: 'noticias', labelKey: 'nav.noticias' },
   { path: 'contacto', labelKey: 'nav.contacto' },
 ]
 
