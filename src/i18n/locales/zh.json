@@ -154,5 +154,350 @@
     "notFoundHome": "返回首页",
     "pageHeroEyebrow": "{{number}} {{label}}",
     "breadcrumbAria": "面包屑导航"
+  },
+  "institucional": {
+    "page": {
+      "eyebrow": "关于矿业秘书处",
+      "title": "机构概况",
+      "description": "欢迎访问拉里奥哈省政府矿业秘书处的机构门户。",
+      "sectionNavAria": "机构概况页面的栏目"
+    },
+    "quienesSomos": {
+      "title": "关于我们",
+      "body": "我们是负责在全省规划、规范、促进和监督矿业活动的主管机关。我们的宗旨是推动现代、包容、具有鲜明拉里奥哈特色的矿业发展，有策略地兼顾经济增长、社会福祉和环境保护。我们采用参与式模式，协同科研学术界、环境秘书处、EMSE 等公营企业、Kallpa I+D 等创新平台，并以当地社区作为各项政策的核心。",
+      "imageAlt": "拉里奥哈矿业景观"
+    },
+    "autoridades": {
+      "title": "机构负责人",
+      "intro": "矿业秘书处管理团队负责执行本省矿业政策，并实施技术和机构监督，确保为实现本省福祉而确定的可持续、透明和地方发展各项战略目标得到落实。",
+      "labels": {
+        "name": "姓名",
+        "role": "职务",
+        "email": "电子邮箱",
+        "website": "网站",
+        "address": "地址"
+      },
+      "gobernador": {
+        "heading": "拉里奥哈省政府",
+        "role": "拉里奥哈省长",
+        "imageAlt": "Ricardo Clemente Quintela的照片"
+      },
+      "vicegobernadora": {
+        "heading": "拉里奥哈省政府",
+        "role": "拉里奥哈副省长",
+        "imageAlt": "Teresita Madera的照片"
+      },
+      "ministro": {
+        "heading": "劳动、就业、工业与矿业部",
+        "role": "劳动、就业、工业与矿业部部长",
+        "imageAlt": "Federico Bazan的照片"
+      },
+      "secretaria": {
+        "heading": "矿业秘书处",
+        "role": "矿业秘书",
+        "placeholderAlt": "Ivanna María Guardia的姓名首字母"
+      },
+      "unidades": {
+        "dgMineria": "矿业总局",
+        "dEscribaniaMinas": "矿业权利登记局",
+        "dCatastroMinero": "矿业地籍局",
+        "dGeologiaMinera": "矿业地质局",
+        "dEconomiaMinera": "矿业经济局",
+        "dPoliciaMinera": "矿业监察局",
+        "dgAsuntosLegales": "法律事务总局",
+        "dgDesarrolloProductivo": "矿业生产发展总局",
+        "dServicioMinero": "矿业服务局",
+        "dgAdministracion": "行政管理总局",
+        "cRendicionesCuentasPresupuestoPatrimonio": "决算、预算与资产协调处",
+        "cTesoreria": "财务协调处",
+        "cPersonal": "人事协调处",
+        "dgDespacho": "文书总局（Despacho）"
+      }
+    },
+    "funciones": {
+      "title": "职能与职权",
+      "unidades": {
+        "secretaria": {
+          "title": "矿业与非可再生资源秘书处",
+          "items": {
+            "asistirPoderEjecutivo": "就本省可持续矿业活动协助行政权和生产与环境部。",
+            "definirObjetivos": "确定矿业发展的目标、政策和战略行动。",
+            "ejecutarPlanes": "执行其职权范围内的计划、方案和项目。",
+            "proponerPolitica": "提出并执行可持续矿业政策。",
+            "representarEstado": "在国家、区域和国际机构面前代表省级政府。",
+            "participarCredito": "参与矿业信贷获取政策，并制定融资方案。",
+            "coordinarAsistencia": "与公共机构、私人机构及民间社会组织协调技术援助行动。",
+            "fortalecerVinculacion": "加强与各市、社会组织、专业组织和学术组织的联系。"
+          }
+        },
+        "dgMineria": {
+          "title": "矿业总局",
+          "items": {
+            "planificarDesarrollo": "按短期、中期和长期目标规划矿业发展。",
+            "promoverAprovechamiento": "促进合理利用地质和矿业资源，以推动本省社会经济发展。",
+            "coordinarPoliticaNacional": "通过参与 OFEMI 和 COFEMIN，协调国家矿业政策在本省的实施。",
+            "proponerEjecutarControlar": "提出、执行并监督本省矿业政策。",
+            "articularPoliticas": "使本省政策与市级和国家级政策相衔接。",
+            "promoverRiesgos": "促进对地质风险和本底环境条件的了解。",
+            "coordinarCooperacion": "协调合作方案，并推动工业、环境和社会方面的良好做法。"
+          }
+        },
+        "escribaniaMinas": {
+          "title": "矿业权利登记局",
+          "dependsOn": "隶属于矿业总局。",
+          "items": {
+            "llevarRegistros": "管理本省矿业权利登记。",
+            "llevarPadronCanon": "管理矿业权年费名册。",
+            "realizarNotificaciones": "办理其职权范围内的通知和催告。",
+            "asistirDireccionGeneral": "在矿业登记、名册和通知事务上协助总局。",
+            "informarRegistros": "定期报告矿业权利登记情况。",
+            "cumplirCodigo": "履行《矿业法典》及配套法规规定的职能。",
+            "dejarConstancia": "记录申请书和请求的提交情况，注明日期、时间、提交人姓名及所附文件。",
+            "extenderCertificados": "出具权属证书及其他证明。",
+            "informarRequisitos": "说明各案卷和申请是否符合法定要求。",
+            "certificarPlazos": "证明每个案卷法定时限的届满。",
+            "otrasTareas": "办理矿业总局要求的其他工作。"
+          }
+        },
+        "mesaEntradas": {
+          "title": "Promotor（收发文）",
+          "dependsOn": "隶属于矿业权利登记局。",
+          "items": {
+            "registrarPresentacion": "登记每份申请书、请求、表格或说明的收文编号、日期和时间。",
+            "llevarUbicacion": "登记每个案卷、说明或申请的所在位置。"
+          }
+        },
+        "catastroMinero": {
+          "title": "矿业地籍局",
+          "dependsOn": "隶属于矿业总局。",
+          "items": {
+            "asignarMatriculas": "编定地籍号，并按其时间顺序整理登记。",
+            "ordenarCatastro": "整理并更新本省矿业地籍。",
+            "registrarDerechos": "按照文件规定的坐标系统，登记已申请和正在办理的矿业权利。",
+            "informarDerechos": "说明已登记矿业权利的位置、界限、面积和坐标。",
+            "participarMensuras": "参与矿山、探矿许可、采石场及其他矿业权利的测量、划界和界桩标定，以及地役权和矿区便道的相关工作。",
+            "aprobarMensuras": "核准并登记测量、图件、说明书、控制点联测及其职权范围内的其他技术工作。"
+          }
+        },
+        "topografia": {
+          "title": "Promotor（地形测量）",
+          "dependsOn": "隶属于矿业地籍局。",
+          "items": {
+            "controlarTareas": "监督并实施本省 pedimentos mineros 的地形大地测量工作。",
+            "mantenerRed": "维护大地控制点网，为野外测量提供依据。",
+            "asegurarUbicacion": "确保矿业权利的位置准确。"
+          }
+        },
+        "graficoCatastral": {
+          "title": "Promotor（地籍图件）",
+          "dependsOn": "隶属于矿业地籍局。",
+          "items": {
+            "controlarRegistro": "系统监督并更新 pedimentos mineros 的地籍登记。",
+            "aplicarCodigo": "适用《矿业法典》中有关地籍的规定。",
+            "contribuirSeguridad": "维护矿业权利的法律确定性，并改善投资条件。"
+          }
+        },
+        "geologiaMinera": {
+          "title": "矿业地质局",
+          "dependsOn": "隶属于矿业总局。",
+          "items": {
+            "asesorar": "就其专业事项向相关部门提供咨询。",
+            "evaluarCanteras": "评估采石场开发利用项目。",
+            "evaluarMuestras": "评估随发现申报提交的矿物样品。",
+            "organizarMuestras": "组织法定样品的存放和归档。",
+            "analizarProgramas": "分析并评估最低工作计划以及用于勘探的设备和装备。",
+            "evaluarLabores": "评估已提交的 labores legales 并出具意见。",
+            "realizarAnalisis": "自行或委托第三方进行化学分析、金属量分析及其他必要研究。",
+            "analizarDeclaraciones": "分析用于结算矿业权利金的宣誓申报书。",
+            "estudiosGeologicos": "为矿山和采石场开采开展地质研究。",
+            "estudiarAcceso": "研究到达矿床的通道问题，并规划修建矿区便道所需的工程。",
+            "registroConsultores": "登记有资格签署地质项目或矿床开发利用项目的顾问。"
+          }
+        },
+        "trabajosGeologicos": {
+          "title": "Promotor（地质工作）",
+          "dependsOn": "隶属于矿业地质局。",
+          "items": {
+            "seleccionarPuntos": "选定地点或地理区域，以确定本省的地质和矿业资源。",
+            "promoverUso": "在可持续的环境框架内，促进负责任地利用这些资源，以造福居民。"
+          }
+        },
+        "economiaMinera": {
+          "title": "矿业经济局",
+          "dependsOn": "隶属于矿业总局。",
+          "items": {
+            "estudiarInversiones": "研究并评估探矿许可中预计的投资。",
+            "analizarProyectos": "分析资本投资项目以及矿山投产或恢复生产的项目。",
+            "determinarRegalias": "确定矿业权利金和采石场开采费的金额。",
+            "venderGuias": "出售矿物、岩石和砂石骨料的矿产品准运单。"
+          }
+        },
+        "registroProductores": {
+          "title": "Promotor（矿业生产者与矿业从业者登记）",
+          "dependsOn": "隶属于矿业经济局。",
+          "items": {
+            "relevarProductores": "调查在本省境内从事矿业相关活动的生产商。",
+            "mantenerRegistro": "维护生产商登记。",
+            "coordinarSuim": "协调与国家统一矿业信息系统（SUIM）相关的信息管理工作。",
+            "articularInformacion": "衔接国家、省和市层面的统计、地质、地籍和项目信息。"
+          }
+        },
+        "policiaMinera": {
+          "title": "矿业监察局",
+          "dependsOn": "隶属于矿业总局。",
+          "items": {
+            "controlarTrabajos": "监督和检查矿物与岩石的勘探、开采及处理或加工工作。",
+            "protegerSeguridad": "保护安全，维护矿井工程和 pertenencias mineras 的完好，并保障作业人员的健康以及自然与社会环境。",
+            "inspeccionar": "检查矿床、开采点、工厂及其他矿业设施或活动。",
+            "constatarInfracciones": "查实违反法律、安全与卫生规范的行为，并制作相应笔录。",
+            "controlarTransito": "在全省监督矿物、岩石和砂石骨料的流通。",
+            "verificarGuias": "核查矿产品准运单是否齐全、记载是否正确。"
+          }
+        },
+        "fiscalizacion": {
+          "title": "Promotor（勘探、开采及矿业场所监督检查）",
+          "dependsOn": "隶属于矿业监察局。",
+          "items": {
+            "evaluarSistemas": "评估矿业活动所采用的制度和工作程序。",
+            "fiscalizarRacionalidad": "监督检查其合理性以及对良好管理标准的遵守情况。",
+            "comprobarNormas": "核查是否遵守本省和国家的规范。",
+            "verificarBuenasPracticas": "核查工业、环境和社会方面良好做法的落实情况。"
+          }
+        },
+        "dgRecursos": {
+          "title": "非可再生资源总局",
+          "items": {
+            "ejecutarPolitica": "执行本省矿业、地质和非可再生资源政策。",
+            "velarNormas": "监督国家规范和本省规范的执行，并担任该事项的实施机关。",
+            "relevarRecursos": "调查本省的非可再生资源。",
+            "mantenerBud": "在统一数据库（BUD）中更新其图件登记。",
+            "intervenirExplotacion": "参与本省非可再生资源的准备和开采。"
+          }
+        },
+        "gestionProyectos": {
+          "title": "项目管理与评估局",
+          "dependsOn": "隶属于非可再生资源总局。",
+          "items": {
+            "asistirSecretaria": "协助矿业秘书处设计并实施矿业政策。",
+            "intervenirInversores": "参与与投资者和本行业企业的联系。",
+            "participarDesarrollo": "参与旨在促进本省矿业发展的行动。"
+          }
+        },
+        "dgDesarrollo": {
+          "title": "矿业生产发展总局",
+          "items": {
+            "promoverActividad": "在考虑社会因素的前提下促进矿业活动。",
+            "evaluarProyectos": "评估并管理矿业发展项目。",
+            "fomentarServicios": "扶持矿业服务以及生产和教育单位。",
+            "impulsarLaboratorios": "推动样品分析和地球化学实验室的建设。",
+            "crearMuseo": "创建并协调 Museo Minero–Petrológico Riojano。",
+            "mantenerRelaciones": "就其职权事项与社区保持联系。",
+            "brindarAsistencia": "向矿业生产商提供技术援助。",
+            "intervenirRegimenes": "参与制定生产活动促进和保护制度。",
+            "coordinarProyectos": "与国际、国家、省和市级机构协调矿业促进与发展项目。"
+          }
+        },
+        "valleBermejo": {
+          "title": "Valle del Bermejo 与 Llanos Sur 协调处",
+          "dependsOn": "隶属于矿业生产发展总局。",
+          "items": {
+            "contribuirPlanificacion": "参与该地区矿业发展的战略规划。",
+            "considerarRecursos": "考虑现有矿产资源，以及地方、省、国家和国际市场的预计需求。"
+          }
+        },
+        "servicioMinero": {
+          "title": "矿业服务局",
+          "dependsOn": "隶属于矿业生产发展总局。",
+          "items": {
+            "colaborarPoliticas": "参与中长期矿业发展行动和政策的设计与实施。",
+            "promoverInversiones": "促进矿业活动各阶段的投资。",
+            "interactuarInversores": "与潜在投资者联系，并协助投资落地。",
+            "proporcionarInformacion": "提供法律、地质、地籍、矿业项目及行业参与方的信息。"
+          }
+        },
+        "dgAdministracion": {
+          "title": "行政管理总局",
+          "items": {
+            "administrarRecursos": "按照效能、效率和透明的标准管理人员、经济和财政资源。",
+            "dirigirContabilidad": "领导会计信息系统的工作。",
+            "dirigirProcesos": "领导行政登记与控制、会计、预算和出纳流程。",
+            "supervisarCompras": "监督采购和合同订立。",
+            "administrarPatrimonio": "管理和监督资产清册及资产登记。",
+            "coordinarPersonal": "协调人事事务并及时更新人员变动。",
+            "definirIndicadores": "制定指标，以评估预算执行情况。",
+            "registrarRecursos": "登记并监督经济和财政资源。",
+            "ejecutarAcciones": "依照现行规范执行并监督行政工作。",
+            "supervisarRendiciones": "监督或办理其负责的资源和资产的决算。"
+          }
+        },
+        "rendicionCuentas": {
+          "title": "决算、预算与资产协调处",
+          "dependsOn": "隶属于行政管理总局。",
+          "items": {
+            "asistirPresupuesto": "协助年度预算的编制、执行和评估。",
+            "prepararAnteproyecto": "编制并办理支出预算草案和收入测算。",
+            "registrarEjecucion": "按月登记预算执行情况。",
+            "tramitarModificaciones": "办理预算拨款的调整。",
+            "registrarCuotas": "登记每月的承诺数和权责发生数，并报告可用余额。",
+            "mantenerBienes": "集中并及时登记矿业秘书处的资产。",
+            "intervenirMovimientos": "参与资产的入账、核销和调拨。",
+            "organizarArchivo": "整理由 delegación fiscal 核准的付款指令档案。"
+          }
+        },
+        "tesoreria": {
+          "title": "财务协调处",
+          "dependsOn": "隶属于行政管理总局。",
+          "items": {
+            "asistirFondos": "协助管理和保管矿业秘书处的资金和有价证券。",
+            "registrarMovimientos": "对收入和支出进行会计登记，并及时更新相应账簿。",
+            "elaborarParte": "编制每日出纳报表、银行对账以及月度和累计资金平衡表。",
+            "administrarValores": "管理和保管周转金、履约保证保险单、保证金及其他金融票证。",
+            "efectuarPagos": "办理采购、合同和工资的付款。",
+            "tramitesBancarios": "办理其职能所需的银行手续。"
+          }
+        },
+        "personal": {
+          "title": "人事协调处",
+          "dependsOn": "隶属于行政管理总局。",
+          "items": {
+            "planificarRecursos": "全面规划和管理人力资源。",
+            "determinarNecesidades": "确定当前和未来的人员需求。",
+            "elevarPropuestas": "就人员录用、晋升、任命、接替和离职提出建议。",
+            "mantenerHistorial": "保管人员履历登记。",
+            "promoverCapacitacion": "促进持续培训和能力发展。",
+            "evaluarRiesgos": "评估并控制工作场所的风险和安全因素。",
+            "procurarBienestar": "关注公务人员的福利。",
+            "asistirRecursosHumanos": "在人力资源事务上协助行政管理总局。"
+          }
+        },
+        "asuntosLegales": {
+          "title": "法律事务总局",
+          "items": {
+            "contribuirNormas": "参与法律规范草案的起草。",
+            "asesorarDependencias": "向矿业秘书处各下属单位提供咨询。",
+            "intervenirDocumentacion": "参与与公函和通知有关的文件处理。",
+            "supervisarProyectos": "监督规范草案的研究、分析和起草。",
+            "asesorarNormativa": "就适用规范提供咨询，并出具法律意见。",
+            "dictaminarRecursos": "就针对矿业秘书处及其下属单位行政行为提起的行政复议出具意见。",
+            "intervenirConvenios": "参与与其职权相关的协议和协定的起草、签署、执行和适用。",
+            "intervenirContratos": "参与与本省矿业活动有关的合同草案及其他法律文书。"
+          }
+        },
+        "despacho": {
+          "title": "文书总局",
+          "items": {
+            "elaborarProyectos": "起草属于矿业秘书处职权的法律、法令和决议草案。",
+            "disponerNotificacion": "安排行政行为的通知。",
+            "intervenirAsesoramiento": "参与其职权范围内问题的研究和法律咨询。",
+            "participarRecursos": "参与行政复议的办理。",
+            "registrarDocumentacion": "登记文件和信函的接收、流转和发出。",
+            "ordenarTramitacion": "安排其办理、分送和归档。",
+            "protocolizarActos": "将行政行为登记入册、复制、认证并妥为保管。",
+            "analizarNormativa": "分析并整理现行规范。",
+            "detectarVacios": "发现规范空白或法律重叠，并提出相应修正。"
+          }
+        }
+      }
+    }
   }
 }
