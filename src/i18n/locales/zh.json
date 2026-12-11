@@ -75,6 +75,10 @@
       "eyebrow": "入口",
       "title": "机构门户",
       "subtitle": "请访问与矿业供应商及本省公营企业相关的官方网站。",
+      "controls": {
+        "previous": "上一张",
+        "next": "下一张"
+      },
       "proveedores": {
         "title": "矿业供应商名录",
         "description": "请将贵公司列入拉里奥哈官方矿业供应商登记，并申请承接本行业公布的业务需求。",
@@ -89,6 +93,10 @@
         "title": "Kallpa Energía",
         "description": "专注于可持续矿业项目和职业培训的本地企业。",
         "cta": "访问网站"
+      },
+      "simlar": {
+        "title": "SIMLaR",
+        "description": "查询拉里奥哈省的矿业信息，并通过交互式地图查看矿业项目。"
       }
     },
     "missionObjectives": {

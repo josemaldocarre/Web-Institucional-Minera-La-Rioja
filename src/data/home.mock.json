@@ -154,6 +154,14 @@
         "descriptionKey": "home.externalPortals.kallpa.description",
         "ctaKey": "home.externalPortals.kallpa.cta",
         "accent": "orange"
+      },
+      {
+        "href": "https://sim.larioja.gob.ar/",
+        "image": "/images/gestion-minera/simlar.png",
+        "titleKey": "home.externalPortals.simlar.title",
+        "descriptionKey": "home.externalPortals.simlar.description",
+        "ctaKey": "home.externalPortals.emse.cta",
+        "accent": "green"
       }
     ]
   },

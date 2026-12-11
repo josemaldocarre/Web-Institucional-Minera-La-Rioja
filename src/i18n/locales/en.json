@@ -93,6 +93,10 @@
       "eyebrow": "Access",
       "title": "Institutional portals",
       "subtitle": "Go to the official sites for mining suppliers and the provincial state-owned company.",
+      "controls": {
+        "previous": "Previous",
+        "next": "Next"
+      },
       "proveedores": {
         "title": "Mining Suppliers Registry",
         "description": "Register your company in the official mining suppliers registry of La Rioja and apply for the demands published by the sector.",
@@ -107,6 +111,10 @@
         "title": "Kallpa Energía",
         "description": "Local company focused on sustainable mining projects and professional training.",
         "cta": "Visit site"
+      },
+      "simlar": {
+        "title": "SIMLaR",
+        "description": "Explore mining information from La Rioja and view projects on an interactive map."
       }
     },
     "missionObjectives": {

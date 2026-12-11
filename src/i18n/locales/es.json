@@ -93,6 +93,10 @@
       "eyebrow": "Accesos",
       "title": "Portales institucionales",
       "subtitle": "Ingresá a los sitios oficiales vinculados a proveedores mineros y a la empresa pública provincial.",
+      "controls": {
+        "previous": "Anterior",
+        "next": "Siguiente"
+      },
       "proveedores": {
         "title": "Registro de Proveedores Mineros",
         "description": "Inscribí tu empresa en el registro oficial de proveedores mineros de La Rioja y postulate a las demandas del sector.",
@@ -107,6 +111,10 @@
         "title": "Kallpa Energía",
         "description": "Empresa local enfocada en proyectos mineros sostenibles y formación profesional.",
         "cta": "Visitar sitio"
+      },
+      "simlar": {
+        "title": "SIMLaR",
+        "description": "Consultá la información minera de La Rioja y explorá los proyectos en un visor interactivo."
       }
     },
     "missionObjectives": {
