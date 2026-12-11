@@ -1,0 +1,39 @@
+{
+  "layout": {
+    "skipToContent": "跳到主要内容",
+    "navAriaLabel": "主导航",
+    "logoAlt": "拉里奥哈省政府 - 机构标识",
+    "langSwitcherAria": "选择语言",
+    "langMobileHint": "语言：{{lang}}",
+    "menuOpen": "打开导航菜单",
+    "menuClose": "关闭导航菜单",
+    "ministerioLogoAlt": "劳动、就业、工业与矿业部 - 拉里奥哈",
+    "gobiernoLogoAlt": "拉里奥哈省政府",
+    "footerAriaLabel": "机构页脚"
+  },
+  "nav": {
+    "inicio": "首页",
+    "institucional": "机构概况",
+    "gestionMinera": "矿业管理",
+    "informacionPublica": "公开文件",
+    "programas": "计划",
+    "noticias": "新闻",
+    "contacto": "联系我们"
+  },
+  "seo": {
+    "documentTitleHome": "拉里奥哈矿业 - 机构网站",
+    "metaDescriptionHome": "拉里奥哈矿业机构网站：面向公众介绍透明度、办事手续及相关信息。",
+    "documentTitleNews": "新闻 - 拉里奥哈矿业",
+    "metaDescriptionNews": "关于本省矿业活动的机构、环境和社区信息。",
+    "documentTitleNewsArticle": "{{title}} - 拉里奥哈矿业"
+  },
+  "common": {
+    "loading": "正在加载……",
+    "pagePlaceholder": "本栏目正在筹备，正式内容即将在此发布。",
+    "notFoundTitle": "未找到页面",
+    "notFoundBody": "所请求的地址不存在或已移动。",
+    "notFoundHome": "返回首页",
+    "pageHeroEyebrow": "{{number}} {{label}}",
+    "breadcrumbAria": "面包屑导航"
+  }
+}
