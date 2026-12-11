@@ -66,6 +66,9 @@
         "description": "关于矿业特许、界限和矿业可利用情况的地理信息。",
         "cta": "下载",
         "badge": "DWG"
+      },
+      "desarrolloMinero": {
+        "description": "查阅有关拉里奥哈省矿业发展的官方文件。"
       }
     },
     "externalPortals": {

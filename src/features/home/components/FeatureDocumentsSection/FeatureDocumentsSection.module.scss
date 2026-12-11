@@ -1,6 +1,9 @@
 @use '../../../../styles/variables' as v;
 @use '../../../../styles/mixins' as m;
 
+$documents-tablet: 48rem;
+$documents-desktop: 75rem;
+
 .surface {
   background-color: color-mix(
     in srgb,
@@ -163,6 +166,12 @@
   }
 }
 
+@media (width >= $documents-tablet) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (width >= v.$breakpoint-header-desktop) {
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -172,5 +181,20 @@
   .card {
     min-height: 22rem;
     padding: var(--space-10) var(--space-8);
+  }
+}
+
+@media (width >= $documents-desktop) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .card {
+    min-height: 0;
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .cardTitle {
+    font-size: var(--font-size-lg);
   }
 }

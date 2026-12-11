@@ -84,6 +84,9 @@
         "description": "Geographic information on concessions, boundaries, and mining availability.",
         "cta": "Download",
         "badge": "DWG"
+      },
+      "desarrolloMinero": {
+        "description": "Read the official document on mining development in La Rioja."
       }
     },
     "externalPortals": {

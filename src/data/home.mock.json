@@ -114,6 +114,15 @@
         "ctaKey": "home.featureDocuments.catastro.cta",
         "badgeKey": "home.featureDocuments.catastro.badge",
         "accent": "green"
+      },
+      {
+        "href": "https://larioja.gob.ar/desarrollo-minero.pdf",
+        "icon": "plan",
+        "titleKey": "informacionPublica.categories.transparencia.resources.desarrolloMinero",
+        "descriptionKey": "home.featureDocuments.desarrolloMinero.description",
+        "ctaKey": "home.featureDocuments.plan.cta",
+        "badgeKey": "home.featureDocuments.plan.badge",
+        "accent": "orange"
       }
     ]
   },

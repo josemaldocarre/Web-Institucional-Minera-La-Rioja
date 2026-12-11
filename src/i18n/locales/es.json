@@ -84,6 +84,9 @@
         "description": "Información geográfica sobre concesiones, límites y disponibilidad minera.",
         "cta": "Descargar",
         "badge": "DWG"
+      },
+      "desarrolloMinero": {
+        "description": "Consultá el documento institucional sobre el desarrollo minero de La Rioja."
       }
     },
     "externalPortals": {
