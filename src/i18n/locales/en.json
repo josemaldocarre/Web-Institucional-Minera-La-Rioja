@@ -13,8 +13,8 @@
   },
   "nav": {
     "inicio": "Home",
-    "institucional": "Institutional",
-    "gestionMinera": "Mining Management",
+    "institucional": "About",
+    "gestionMinera": "Mining administration",
     "informacionPublica": "Public Documents",
     "programas": "Programs",
     "noticias": "News",
@@ -31,10 +31,10 @@
       "email": "mineria@larioja.gob.ar"
     },
     "social": {
-      "facebook": "Facebook - Secretariat of Mining La Rioja",
-      "instagram": "Instagram - Secretariat of Mining La Rioja",
-      "linkedin": "LinkedIn - Secretariat of Mining La Rioja",
-      "youtube": "YouTube - Secretariat of Mining La Rioja"
+      "facebook": "Facebook - Secretariat of Mining of La Rioja",
+      "instagram": "Instagram - Secretariat of Mining of La Rioja",
+      "linkedin": "LinkedIn - Secretariat of Mining of La Rioja",
+      "youtube": "YouTube - Secretariat of Mining of La Rioja"
     },
     "copyright": "© 2026 Secretariat of Mining - Government of La Rioja. All rights reserved."
   },
@@ -58,7 +58,7 @@
         },
         "geo": {
           "title": "Geographic information",
-          "description": "Spatial layers and references related to concessions, boundaries, and land availability."
+          "description": "Spatial layers and references related to concessions, boundaries, and territorial availability."
         }
       }
     },
@@ -89,10 +89,10 @@
     "externalPortals": {
       "eyebrow": "Access",
       "title": "Institutional portals",
-      "subtitle": "Go to the official sites for mining suppliers and the provincial public mining company.",
+      "subtitle": "Go to the official sites for mining suppliers and the provincial state-owned company.",
       "proveedores": {
         "title": "Mining Suppliers Registry",
-        "description": "Register your company in the official mining suppliers registry of La Rioja and apply for sector demand.",
+        "description": "Register your company in the official mining suppliers registry of La Rioja and apply for the demands published by the sector.",
         "cta": "Go to the registry"
       },
       "emse": {
@@ -103,7 +103,7 @@
       "kallpa": {
         "title": "Kallpa Energía",
         "description": "Local company focused on sustainable mining projects and professional training.",
-        "cta": "Visit website"
+        "cta": "Visit site"
       }
     },
     "missionObjectives": {
@@ -121,8 +121,8 @@
       "specific": {
         "title": "Specific objectives",
         "items": {
-          "one": "Modernize and strengthen the mining regulatory and institutional framework, promoting a unified, clear, and up-to-date system that provides legal certainty, streamlines procedures, and improves coordination among the Province, municipalities, and the Nation.",
-          "two": "Create conditions of predictability and competitiveness for the development of mining activity, promoting responsible investment, strengthening Riojan suppliers, encouraging value added, and improving access to and use of up-to-date geological, mining, and environmental information.",
+          "one": "Modernize and strengthen the mining regulatory and institutional framework, promoting a unified, clear, and up-to-date system that provides legal certainty, streamlines procedures, and improves coordination among the Province, municipalities, and the national government.",
+          "two": "Create conditions of predictability and competitiveness for the development of mining activity, promoting responsible investment, strengthening Riojan suppliers, promoting value addition, and improving access to and use of up-to-date geological, mining, and environmental information.",
           "three": "Strengthen the systems for oversight, inspection, and monitoring of mining activity, ensuring compliance with current regulations, continuous follow-up of projects, and coordination with environmental authorities and other competent bodies.",
           "four": "Link the education, science, and technology system with provincial mining development, expanding opportunities for education, training, research, and job placement, especially for young people and women.",
           "five": "Strengthen transparency and access to mining information, ensuring clear, accessible, and timely information on projects, procedures, controls, and results, as a basis for dialogue and community participation."
@@ -158,14 +158,14 @@
     }
   },
   "noticias": {
-    "pageTitle": "News from mining in La Rioja",
+    "pageTitle": "Mining news from La Rioja",
     "pageDescription": "Institutional, environmental and community information about mining activity in the province.",
     "filtersLabel": "Filter news by category",
     "filterAll": "All",
     "readMore": "Read more",
     "backToNews": "Back to news",
     "backToList": "Back to the list",
-    "empty": "There are no news items in this category.",
+    "empty": "There is no news in this category.",
     "categories": {
       "institucional": "Institutional",
       "ambiente": "Environment",
@@ -194,7 +194,7 @@
   "institucional": {
     "page": {
       "eyebrow": "About the Secretariat",
-      "title": "Institutional",
+      "title": "About",
       "description": "Welcome to the institutional portal of the Secretariat of Mining of the Government of La Rioja.",
       "sectionNavAria": "Sections of the institutional page"
     },
@@ -242,11 +242,11 @@
         "dPoliciaMinera": "Directorate of Mining Police",
         "dgAsuntosLegales": "General Directorate of Legal Affairs",
         "dgDesarrolloProductivo": "General Directorate of Productive Mining Development",
-        "dServicioMinero": "Mining Service Directorate",
+        "dServicioMinero": "Directorate of Mining Services",
         "dgAdministracion": "General Directorate of Administration",
-        "cRendicionesCuentasPresupuestoPatrimonio": "Coordination of Account Settlements, Budget, and Assets",
-        "cTesoreria": "Treasury Coordination",
-        "cPersonal": "Personnel Coordination",
+        "cRendicionesCuentasPresupuestoPatrimonio": "Coordination of Accountability Reports, Budget, and Assets",
+        "cTesoreria": "Coordination of the Treasury",
+        "cPersonal": "Coordination of Personnel",
         "dgDespacho": "General Directorate of Dispatch"
       }
     },
@@ -275,7 +275,7 @@
             "proponerEjecutarControlar": "Propose, implement, and oversee provincial mining policy.",
             "articularPoliticas": "Align provincial policies with municipal and national policies.",
             "promoverRiesgos": "Promote knowledge of geological risks and baseline environmental conditions.",
-            "coordinarCooperacion": "Coordinate cooperation programs and encourage sound industrial, environmental, and social practices."
+            "coordinarCooperacion": "Coordinate cooperation programs and encourage good industrial, environmental, and social practices."
           }
         },
         "escribaniaMinas": {
@@ -312,7 +312,7 @@
             "registrarDerechos": "Register requested mining rights and those in process using the coordinate system indicated in the document.",
             "informarDerechos": "Report on registered mining rights, their location, boundaries, area, and coordinates.",
             "participarMensuras": "Take part in surveys, boundary demarcations, and monumenting of mines, exploration permits, quarries, and other mining rights, as well as easements and mining tracks.",
-            "aprobarMensuras": "Approve and register surveys, plans, descriptive reports, ties, and other technical tasks within its competence."
+            "aprobarMensuras": "Approve and register surveys, plans, descriptive reports, survey ties, and other technical tasks within its competence."
           }
         },
         "topografia": {
@@ -362,7 +362,7 @@
           "title": "Directorate of Mining Economy",
           "dependsOn": "Reports to the General Directorate of Mining.",
           "items": {
-            "estudiarInversiones": "Study and evaluate the investments planned for exploration and prospecting permits.",
+            "estudiarInversiones": "Study and evaluate the investments planned for exploration permits and cateos.",
             "analizarProyectos": "Analyze capital investment projects and projects to activate or reactivate mines.",
             "determinarRegalias": "Determine the amounts of mining royalties and quarry exploitation fees.",
             "venderGuias": "Sell transit permits for minerals, rocks, and aggregates."
@@ -385,7 +385,7 @@
             "controlarTrabajos": "Oversee and inspect exploration, exploitation, and the treatment or processing of minerals and rocks.",
             "protegerSeguridad": "Protect safety, the preservation of workings and mining holdings, workers' health, and the natural and social environment.",
             "inspeccionar": "Inspect deposits, operations, plants, and other mining facilities or activities.",
-            "constatarInfracciones": "Verify breaches of legal, safety, and hygiene rules and draw up the corresponding reports.",
+            "constatarInfracciones": "Verify breaches of legal, safety, and hygiene rules and draw up the corresponding official records.",
             "controlarTransito": "Control the transit of minerals, rocks, and aggregates throughout the province.",
             "verificarGuias": "Verify the existence and proper documentation of transit permits."
           }
@@ -397,7 +397,7 @@
             "evaluarSistemas": "Evaluate the systems and procedures used in mining activity.",
             "fiscalizarRacionalidad": "Inspect their soundness and compliance with criteria of good management.",
             "comprobarNormas": "Verify compliance with provincial and national rules.",
-            "verificarBuenasPracticas": "Verify the application of sound industrial, environmental, and social practices."
+            "verificarBuenasPracticas": "Verify the application of good industrial, environmental, and social practices."
           }
         },
         "dgRecursos": {
@@ -442,7 +442,7 @@
           }
         },
         "servicioMinero": {
-          "title": "Mining Service Directorate",
+          "title": "Directorate of Mining Services",
           "dependsOn": "Reports to the General Directorate of Productive Mining Development.",
           "items": {
             "colaborarPoliticas": "Collaborate in the design and implementation of medium- and long-term mining development actions and policies.",
@@ -458,8 +458,8 @@
             "dirigirContabilidad": "Direct the activities of the accounting information system.",
             "dirigirProcesos": "Direct the processes of administrative recording and control, accounting, budget, and treasury.",
             "supervisarCompras": "Supervise purchases and procurement.",
-            "administrarPatrimonio": "Administer and control the inventory and the patrimonial register of assets.",
-            "coordinarPersonal": "Coordinate personnel matters and keep staff updates current.",
+            "administrarPatrimonio": "Administer and control the inventory and the asset register.",
+            "coordinarPersonal": "Coordinate personnel matters and keep personnel status changes current.",
             "definirIndicadores": "Define indicators to evaluate budget execution.",
             "registrarRecursos": "Record and audit economic and financial resources.",
             "ejecutarAcciones": "Carry out and supervise administrative actions in accordance with current regulations.",
@@ -467,7 +467,7 @@
           }
         },
         "rendicionCuentas": {
-          "title": "Coordination of Account Settlement, Budget, and Assets",
+          "title": "Coordination of Accountability, Budget, and Assets",
           "dependsOn": "Reports to the General Directorate of Administration.",
           "items": {
             "asistirPresupuesto": "Assist in the formulation, execution, and evaluation of the annual budget.",
@@ -481,7 +481,7 @@
           }
         },
         "tesoreria": {
-          "title": "Treasury Coordination",
+          "title": "Coordination of the Treasury",
           "dependsOn": "Reports to the General Directorate of Administration.",
           "items": {
             "asistirFondos": "Assist in the management and custody of the Secretariat's funds and securities.",
@@ -493,7 +493,7 @@
           }
         },
         "personal": {
-          "title": "Personnel Coordination",
+          "title": "Coordination of Personnel",
           "dependsOn": "Reports to the General Directorate of Administration.",
           "items": {
             "planificarRecursos": "Plan and manage human resources comprehensively.",
@@ -528,7 +528,7 @@
             "participarRecursos": "Participate in the processing of administrative appeals.",
             "registrarDocumentacion": "Record the intake, follow-up, and release of documents and correspondence.",
             "ordenarTramitacion": "Arrange their processing, distribution, and filing.",
-            "protocolizarActos": "Protocolize, reproduce, authenticate, and safeguard administrative acts.",
+            "protocolizarActos": "Record in the official protocol, reproduce, authenticate, and safeguard administrative acts.",
             "analizarNormativa": "Analyze and organize the regulations in force.",
             "detectarVacios": "Identify regulatory gaps or overlapping rules and propose the corresponding corrections."
           }
@@ -543,7 +543,7 @@
     },
     "tramites": {
       "title": "Procedures",
-      "intro": "In order to streamline and make more transparent the administrative management of the province’s mineral resources, we make our digital services and procedures platform available to users and professionals. From this technical space, the Secretariat administers the producers’ registry, manages the Provincial Mining Cadastre in accordance with the National Mining Code, processes claim applications, issues transit permits, and handles mandatory notifications and affidavits, ensuring legal certainty and strict oversight of the activity.",
+      "intro": "In order to streamline and make more transparent the administrative management of the province’s mineral resources, we make our digital services and procedures platform available to users and professionals. From this technical space, the Secretariat administers the producers’ registry, manages the Provincial Mining Cadastre in accordance with the National Mining Code, processes claim applications, issues transit permits, and handles mandatory notifications and sworn statements, ensuring legal certainty and strict oversight of the activity.",
       "catastro": {
         "viewerTitle": "Interactive viewer of {{title}}",
         "downloadDwg": "Download DWG",
@@ -558,7 +558,7 @@
         "legendTitle": "Categories",
         "fields": {
           "type": "Type",
-          "expediente": "File number",
+          "expediente": "Case file no.",
           "titular": "Holder",
           "departamento": "Department",
           "superficie": "Area"
@@ -568,7 +568,7 @@
           "manifestaciones": "Manifestation",
           "canteras": "Quarry",
           "minas": "Mine",
-          "pasma-minas": "Pasma mines",
+          "pasma-minas": "Pasma Minas",
           "aluviones": "Alluvial claims",
           "areas-especiales": "Special areas"
         },
@@ -577,7 +577,7 @@
           "manifestaciones": "Manifestations",
           "canteras": "Quarries",
           "minas": "Mines",
-          "pasma-minas": "Pasma mines",
+          "pasma-minas": "Pasma Minas",
           "aluviones": "Alluvial claims",
           "areas-especiales": "Special areas"
         }
@@ -626,7 +626,7 @@
     "tallerArtesanias": {
       "title": "Handicrafts Workshop",
       "intro": "Mining with a Riojan identity includes, in a special way, the promotion and visibility of small-scale activity and artisan work.",
-      "body": "Through the Stone Workshop, the Secretariat actively promotes adding value at origin to the dimension stone and industrial minerals characteristic of our land, such as granite, slate, and travertine.",
+      "body": "Through the Stone Workshop, the Secretariat actively promotes adding value at origin to the dimension stone and industrial minerals characteristic of our land, such as granite, flagstone, and travertine.",
       "imageAlt": "Handicrafts Workshop",
       "gallery": {
         "itemAlt": "Stone craft {{n}}",
@@ -641,9 +641,9 @@
       "description": "Official communication channels of the Secretariat of Mining of the Government of La Rioja."
     },
     "contact": {
-      "title": "Service channels",
+      "title": "Assistance channels",
       "intro": "We are available to resolve technical inquiries, receive administrative complaints, process transport permits, or provide institutional assistance to producers and citizens.",
-      "body": "Find here our telephone communication channels, official email, public office hours, and the geographic location of our central offices in the city of La Rioja."
+      "body": "Find here our telephone lines, official email, public office hours, and the geographic location of our central offices in the city of La Rioja."
     },
     "hours": {
       "title": "Hours",
@@ -662,7 +662,7 @@
     },
     "social": {
       "title": "Social media",
-      "facebookLabel": "Secretariat of Mining La Rioja"
+      "facebookLabel": "Secretariat of Mining of La Rioja"
     },
     "location": {
       "title": "Address",
