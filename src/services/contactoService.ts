@@ -78,7 +78,7 @@ const contactoData: ContactoPageData = {
       labelKey: 'nav.inicio',
     },
     eyebrow: {
-      number: '5',
+      number: '6',
       labelKey: 'nav.contacto',
     },
     titleKey: 'nav.contacto',
