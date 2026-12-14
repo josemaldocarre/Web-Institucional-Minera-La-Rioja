@@ -545,10 +545,12 @@ const institucionalData: InstitucionalPageData = {
         name: 'Ivanna María Guardia',
         roleKey: 'institucional.autoridades.secretaria.role',
         accent: 'green',
-        placeholder: {
-          initials: 'IG',
-          altKey: 'institucional.autoridades.secretaria.placeholderAlt',
+        image: {
+          src: '/images/institucional/ivanna_maria_guardia.jpeg',
+          altKey: 'institucional.autoridades.secretaria.imageAlt',
         },
+        email: 'mineria@larioja.gob.ar',
+        address: 'Pelagio B. Luna 800',
       },
     ],
     direccionesGenerales: [
