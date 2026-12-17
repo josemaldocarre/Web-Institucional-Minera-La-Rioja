@@ -107,6 +107,11 @@
         "description": "Visit the website of Energía y Minerales Sociedad del Estado, the public company of the Province of La Rioja.",
         "cta": "Visit site"
       },
+      "portalMinero": {
+        "title": "Mining Producers Management System",
+        "description": "Access the website of the Mining Producers Management System of La Rioja.",
+        "cta": "Go to the portal"
+      },
       "kallpa": {
         "title": "Kallpa Energía",
         "description": "Local company focused on sustainable mining projects and professional training.",

@@ -148,12 +148,20 @@
         "accent": "green"
       },
       {
+        "href": "https://productoresmineros.larioja.gob.ar/",
+        "image": "/images/gestion-minera/portal-minero.png",
+        "titleKey": "home.externalPortals.portalMinero.title",
+        "descriptionKey": "home.externalPortals.portalMinero.description",
+        "ctaKey": "home.externalPortals.portalMinero.cta",
+        "accent": "orange"
+      },
+      {
         "href": "https://kallpaenergia.com/",
         "image": "/images/gestion-minera/kallpa.png",
         "titleKey": "home.externalPortals.kallpa.title",
         "descriptionKey": "home.externalPortals.kallpa.description",
         "ctaKey": "home.externalPortals.kallpa.cta",
-        "accent": "orange"
+        "accent": "green"
       },
       {
         "href": "https://sim.larioja.gob.ar/",
@@ -161,7 +169,7 @@
         "titleKey": "home.externalPortals.simlar.title",
         "descriptionKey": "home.externalPortals.simlar.description",
         "ctaKey": "home.externalPortals.emse.cta",
-        "accent": "green"
+        "accent": "orange"
       }
     ]
   },

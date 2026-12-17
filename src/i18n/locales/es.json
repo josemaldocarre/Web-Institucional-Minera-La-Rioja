@@ -107,6 +107,11 @@
         "description": "Accedé al sitio de Energía y Minerales Sociedad del Estado, empresa pública de la provincia de La Rioja.",
         "cta": "Visitar sitio"
       },
+      "portalMinero": {
+        "title": "Sistema de Gestión de Productores Mineros",
+        "description": "Accedé al sitio del Sistema de Gestión de Productores Mineros de La Rioja.",
+        "cta": "Ir al portal"
+      },
       "kallpa": {
         "title": "Kallpa Energía",
         "description": "Empresa local enfocada en proyectos mineros sostenibles y formación profesional.",
