@@ -46,7 +46,7 @@
   flex-wrap: wrap;
 }
 
-.btnDownload {
+.btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -74,7 +74,7 @@
   }
 }
 
-.btnDownloadPdf {
+.btnGreen {
   background-color: var(--color-dark-green);
 
   &:hover {

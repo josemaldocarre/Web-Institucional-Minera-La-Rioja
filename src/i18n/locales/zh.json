@@ -90,8 +90,8 @@
         "cta": "访问网站"
       },
       "portalMinero": {
-        "title": "矿业生产管理系统",
-        "description": "访问拉里奥哈省矿业生产管理系统的网站。",
+        "title": "矿业生产者管理系统",
+        "description": "访问拉里奥哈省矿业生产者管理系统网站。",
         "cta": "访问网站"
       },
       "kallpa": {
@@ -524,6 +524,7 @@
     "tramites": {
       "title": "办事手续",
       "intro": "为提高本省矿产资源行政管理的效率和透明度，现向用户和专业人员提供数字化服务与办事手续平台。矿业秘书处通过这一技术空间管理生产者登记，依照 Código Nacional de Minería 管理本省矿业地籍，办理 pedimentos，签发矿产品准运单，并处理强制性通知和宣誓申报，从而保障法律确定性并对矿业活动实施严格监管。",
+      "portalMinero": "矿业门户",
       "catastro": {
         "viewerTitle": "{{title}}交互式查看器",
         "downloadDwg": "下载 DWG",

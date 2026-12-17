@@ -5,7 +5,7 @@ import { FeatureDocumentCards } from '../../features/home/components/FeatureDocu
 import { gestionMineraService } from '../../services/gestionMineraService'
 import styles from './Tramites.module.scss'
 
-const { titleKey, introKey, services } = gestionMineraService.tramites
+const { titleKey, introKey, portalMinero, services } = gestionMineraService.tramites
 
 function IconDownload() {
   return (
@@ -17,6 +17,18 @@ function IconDownload() {
     </svg>
   )
 }
+
+function IconExternalLink() {
+  return (
+    <svg width={16} height={16} viewBox="0 0 24 24" aria-hidden>
+      <path
+        fill="currentColor"
+        d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"
+      />
+    </svg>
+  )
+}
+
 
 export default function Tramites() {
   const { t } = useTranslation()
@@ -34,6 +46,15 @@ export default function Tramites() {
       title={t(titleKey)}
       description={introKey ? t(introKey) : undefined}
     >
+      <div className={styles.portalMineroContainer}>
+        <a href={portalMinero?.href} className={styles.btn} target="_blank" rel="noopener noreferrer">
+          <span style={{ marginRight: '8px' }}>
+            {portalMinero ? t(portalMinero.ctaKey) : undefined} 
+            </span>
+          <IconExternalLink />
+          </a>
+      </div>
+
       <FeatureDocumentCards
         items={filteredServices.map(
           ({ titleKey: serviceTitleKey, descriptionKey, ctaKey, href, icon, accent, badgeKey }) => ({
@@ -65,7 +86,7 @@ export default function Tramites() {
 
             <div className={styles.downloadActions}>
               {hasDwg && (
-                <a href={catastroData.dwg} className={styles.btnDownload} target="_blank" rel="noopener noreferrer">
+                <a href={catastroData.dwg} className={styles.btn} target="_blank" rel="noopener noreferrer">
                   <IconDownload />
                   <span style={{ marginLeft: '8px' }}>
                     {t('gestionMinera.tramites.catastro.downloadDwg')}
@@ -73,7 +94,7 @@ export default function Tramites() {
                 </a>
               )}
               {hasPdf && (
-                <a href={catastroData.pdf} className={`${styles.btnDownload} ${styles.btnDownloadPdf}`} target="_blank" rel="noopener noreferrer">
+                <a href={catastroData.pdf} className={`${styles.btn} ${styles.btnGreen}`} target="_blank" rel="noopener noreferrer">
                   <IconDownload />
                   <span style={{ marginLeft: '8px' }}>
                     {t('gestionMinera.tramites.catastro.downloadPdf')}

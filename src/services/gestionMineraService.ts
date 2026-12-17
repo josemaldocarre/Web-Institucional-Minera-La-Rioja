@@ -42,6 +42,10 @@ export interface GestionMineraServiceItem {
 export interface GestionMineraTramites {
   readonly titleKey: string
   readonly introKey?: string
+  readonly portalMinero?: {
+    ctaKey: string
+    href: string
+  }
   readonly services: readonly GestionMineraServiceItem[]
 }
 
@@ -66,6 +70,10 @@ const gestionMineraData: GestionMineraPageData = {
   tramites: {
     titleKey: 'gestionMinera.tramites.title',
     introKey: 'gestionMinera.tramites.intro',
+    portalMinero: {
+      ctaKey: 'gestionMinera.tramites.portalMinero',
+      href: 'https://productoresmineros.larioja.gob.ar/',
+    },
     services: [
       {
         id: 'catastro-minero',

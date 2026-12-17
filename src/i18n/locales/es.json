@@ -560,6 +560,7 @@
     "tramites": {
       "title": "Trámites",
       "intro": "Con el objetivo de agilizar y transparentar la gestión administrativa de los recursos minerales de la provincia, ponemos a disposición de los usuarios y profesionales nuestra plataforma de servicios y trámites digitales. Desde este espacio técnico, la Secretaría administra el registro de productores, gestiona el Catastro Minero Provincial conforme al Código Nacional de Minería, tramita pedimentos, emite guías de tránsito y procesa las notificaciones y declaraciones juradas obligatorias, garantizando la seguridad jurídica y el estricto control de la actividad.",
+      "portalMinero": "Portal Minero",
       "catastro": {
         "viewerTitle": "Visor interactivo de {{title}}",
         "downloadDwg": "Descargar DWG",

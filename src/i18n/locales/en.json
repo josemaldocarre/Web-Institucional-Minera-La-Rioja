@@ -109,7 +109,7 @@
       },
       "portalMinero": {
         "title": "Mining Producers Management System",
-        "description": "Access the website of the Mining Producers Management System of La Rioja.",
+        "description": "Access the La Rioja Mining Producers Management System website.",
         "cta": "Go to the portal"
       },
       "kallpa": {
@@ -560,6 +560,7 @@
     "tramites": {
       "title": "Procedures",
       "intro": "In order to streamline and make more transparent the administrative management of the province’s mineral resources, we make our digital services and procedures platform available to users and professionals. From this technical space, the Secretariat administers the producers’ registry, manages the Provincial Mining Cadastre in accordance with the National Mining Code, processes claim applications, issues transit permits, and handles mandatory notifications and sworn statements, ensuring legal certainty and strict oversight of the activity.",
+      "portalMinero": "Mining Portal",
       "catastro": {
         "viewerTitle": "Interactive viewer of {{title}}",
         "downloadDwg": "Download DWG",
